@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "hello": "node bai-01-setup/hello.js",
+    "info": "node bai-01-setup/info.js"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -11,5 +14,8 @@
   "devDependencies": {
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.6"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
   }
 }
