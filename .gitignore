@@ -6,5 +6,9 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
-*.env.env
-tempCodeRunnerFile.jstempCodeRunnerFile.js
+
+# Secrets
+.env
+
+# Code Runner
+tempCodeRunnerFile.js
