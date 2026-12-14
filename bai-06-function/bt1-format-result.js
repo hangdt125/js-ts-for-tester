@@ -5,7 +5,7 @@ const results = [
 ];
 
 const formatResult = ({ name, status, durationMs = 0 }) => {
-  return (`${status} | ${name} | ${durationMs} ms`);
+  return `${status} | ${name} | ${durationMs} ms`;
 };
 
 const printAll = (list, formatter) => {
