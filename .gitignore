@@ -13,4 +13,4 @@ node_modules/
 !.env.example
 
 # Code Runner
-tempCodeRunnerFile.js
+temp*
