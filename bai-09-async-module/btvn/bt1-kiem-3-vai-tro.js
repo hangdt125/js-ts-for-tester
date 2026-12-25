@@ -1,5 +1,5 @@
-import BasePage from "./pages/BasePage.js";
-import { fakePage } from "./utils/fakePage.js";
+import BasePage from "../pages/BasePage.js";
+import { fakePage } from "../utils/fakePage.js";
 
 const users = [
   {
