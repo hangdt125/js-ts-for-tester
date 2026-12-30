@@ -1,4 +1,4 @@
-import { buildUrl } from "./utils/url.ts";
+import { buildUrl } from "../utils/url.ts";
 
 interface User {
   email: string;
